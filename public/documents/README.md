@@ -1,15 +1,9 @@
-# Supplied Regulatory Documents
+# Official Regulatory Documents
 
-Place only real, officially supplied document files in this folder:
+This folder contains the supplied official source PDF and verbatim cropped excerpts used in the **Regulatory Reference** section:
 
-- Page preview images (e.g., `page-01.png`, `page-02.png`, `page-03.png`)
-- Original PDF (e.g., `maharashtra-clinical-establishments-bill-2026.pdf`)
+- `maharashtra-clinical-establishments-bill-2026.pdf` — L. A. Bill No. LI of 2026 (Maharashtra Clinical Establishments (Registration and Regulation) Act, 2026)
+- `section-11.png` — Verbatim crop of Section 11 (*Display of rates and necessary information*), pages 8–9
+- `section-13.png` — Verbatim crop of Section 13 (*Charter of patients’ rights*), pages 9–10
 
-Then update `src/data/documents.ts` with paths starting at `/documents/...`:
-
-```ts
-imageUrl: '/documents/page-01.png',
-pdfUrl: '/documents/maharashtra-clinical-establishments-bill-2026.pdf',
-```
-
-Leaving `imageUrl` and `pdfUrl` as `null` keeps the clean empty placeholder frames active.
+Referenced via `import.meta.env.BASE_URL` inside `src/data/documents.ts` so paths resolve properly on both local dev and GitHub Pages (`/avyon-care/`).
